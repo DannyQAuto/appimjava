@@ -1,0 +1,1 @@
+{"uuid":"2727f1a2-9ff7-494e-8549-3bed696c53ae","name":"AppWin.LoginTest.setUp","children":["ec43356f-5514-4ee6-9f46-80200ef70b0f"],"description":"","befores":[{"name":"setUp","status":"broken","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1742496019870,"stop":1742496019871}],"afters":[],"start":1742496019870,"stop":1742496019871}

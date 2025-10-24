@@ -1,0 +1,43 @@
+<!--?xml version='1.0' encoding='UTF-8' standalone='yes' ?-->
+<html>
+ <head></head>
+ <body>
+  <hierarchy index="0" class="hierarchy" rotation="0" width="1440" height="3120">
+   <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3120]" displayed="true">
+    <android.widget.linearlayout index="0" package="com.win.miwin_app" class="android.widget.LinearLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+     <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" resource-id="android:id/content" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+      <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="true" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+       <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+        <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+         <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+          <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,341]" displayed="true">
+           <android.widget.button index="0" package="com.win.miwin_app" class="android.widget.Button" text="" content-desc="Back" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,145][196,341]" displayed="true" />
+           <android.view.view index="1" package="com.win.miwin_app" class="android.view.View" text="" content-desc="Nueva Solicitud" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[534,212][906,275]" displayed="true" />
+          </android.view.view>
+          <android.widget.scrollview index="1" package="com.win.miwin_app" class="android.widget.ScrollView" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="true" selected="false" bounds="[0,341][1440,2098]" displayed="true">
+           <android.widget.imageview index="0" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="Tipo de solicitud
+Cambio de titularidad" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[102,341][1339,481]" displayed="true" />
+           <android.widget.imageview index="1" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="Tipo de cambio
+Persona natural" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[102,516][1339,684]" displayed="true" />
+           <android.widget.imageview index="2" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="¿De qué trata esta solicitud?" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,744][1384,803]" displayed="true" />
+           <android.view.view index="3" package="com.win.miwin_app" class="android.view.View" text="" content-desc="Ingresa los datos del nuevo titular" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[140,915][1066,996]" displayed="true" />
+           <android.widget.edittext index="4" package="com.win.miwin_app" class="android.widget.EditText" text="Daniel Espiritu Luna" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[140,1052][1300,1220]" displayed="true" hint="Nombres y Apellidos" />
+           <android.widget.edittext index="5" package="com.win.miwin_app" class="android.widget.EditText" text="48413557" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[140,1248][1300,1430]" displayed="true" hint="Número de documento">
+            <android.widget.imageview index="0" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="DNI" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[200,1255][406,1423]" displayed="true" />
+           </android.widget.edittext>
+           <android.widget.edittext index="6" package="com.win.miwin_app" class="android.widget.EditText" text="danny.ing.systems@gmail.com" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[140,1458][1300,1626]" displayed="true" hint="Correo electrónico" />
+           <android.widget.edittext index="7" package="com.win.miwin_app" class="android.widget.EditText" text="" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="true" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[140,1654][1300,1822]" displayed="true" hint="Número de celular" />
+           <android.widget.imageview index="8" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="Documentos requeridos
+0/2 documentos cargados
+Ver todos" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,1990][1384,2098]" displayed="true" />
+          </android.widget.scrollview>
+         </android.view.view>
+        </android.view.view>
+       </android.view.view>
+      </android.widget.framelayout>
+     </android.widget.framelayout>
+    </android.widget.linearlayout>
+   </android.widget.framelayout>
+  </hierarchy>
+ </body>
+</html>

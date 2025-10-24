@@ -1,0 +1,25 @@
+<!--?xml version='1.0' encoding='UTF-8' standalone='yes' ?-->
+<html>
+ <head></head>
+ <body>
+  <hierarchy index="0" class="hierarchy" rotation="0" width="1440" height="3120">
+   <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3120]" displayed="true">
+    <android.widget.linearlayout index="0" package="com.win.miwin_app" class="android.widget.LinearLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+     <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" resource-id="android:id/content" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+      <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+       <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+        <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+         <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+          <android.widget.imageview index="0" package="com.win.miwin_app" class="android.widget.ImageView" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,145][1440,3036]" displayed="true" />
+          <android.view.view index="1" package="com.win.miwin_app" class="android.view.View" text="" content-desc="V 1.2.22" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,2921][1440,2980]" displayed="true" />
+         </android.view.view>
+        </android.view.view>
+       </android.view.view>
+      </android.widget.framelayout>
+     </android.widget.framelayout>
+    </android.widget.linearlayout>
+    <android.view.view index="1" package="com.win.miwin_app" class="android.view.View" text="" resource-id="android:id/navigationBarBackground" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,3036][1440,3120]" displayed="true" />
+   </android.widget.framelayout>
+  </hierarchy>
+ </body>
+</html>

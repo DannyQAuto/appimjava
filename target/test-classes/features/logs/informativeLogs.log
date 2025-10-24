@@ -1,0 +1,9 @@
+19:53:39.930 INFO  AUTOMATION - Suite iniciada: Default Suite
+19:53:47.764 INFO  AUTOMATION - Comenzando el test: fallidoTest
+19:53:47.766 INFO  AUTOMATION - Esperando 2 segundos
+19:53:49.776 INFO  AUTOMATION - Forzando que falle test
+19:53:49.795 INFO  AUTOMATION - Test fallido:fallidoTest
+19:53:56.334 INFO  AUTOMATION - Comenzando el test: primerTest
+19:53:56.335 INFO  AUTOMATION - Esperando 3 segundos
+19:53:59.338 INFO  AUTOMATION - Test Existoso: primerTest
+19:53:59.800 INFO  AUTOMATION - Suite finalizada: Default Suite

@@ -1,0 +1,1 @@
+{"uuid":"ce18789e-ddc8-4a5d-ad18-7d134be7b267","name":"Automation.ItemDetailTest.setUp","children":["3a14091b-c3a4-4b46-aedd-a3156d1f07c1"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1734365880713,"stop":1734365887102}],"afters":[],"start":1734365880713,"stop":1734365887102}

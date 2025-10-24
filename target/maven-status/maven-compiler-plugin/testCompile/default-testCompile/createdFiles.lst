@@ -1,0 +1,16 @@
+Automation\DeepLinkTest.class
+Automation\YourCartTests.class
+utilities\FileManager.class
+Automation\BurgerMenuTests.class
+listeners\SuiteListeners.class
+Automation\ItemDetailTest.class
+utilities\BaseTest.class
+Automation\DrawingTest.class
+Automation\ShoppingTests.class
+listeners\TestListeners.class
+utilities\Logs.class
+listeners\AllureListeners.class
+utilities\Gestures.class
+utilities\DriverProvider.class
+Automation\LoginTest.class
+listeners\AllureListeners$1.class

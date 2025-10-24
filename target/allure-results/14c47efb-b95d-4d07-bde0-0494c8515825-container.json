@@ -1,0 +1,1 @@
+{"uuid":"14c47efb-b95d-4d07-bde0-0494c8515825","name":"AppWin.Reporteria.setUp","children":["46a7c157-c60e-436c-90ae-bcffed7199ed"],"description":"","befores":[{"name":"setUp","status":"broken","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1734478784458,"stop":1734478784458}],"afters":[],"start":1734478784458,"stop":1734478784458}

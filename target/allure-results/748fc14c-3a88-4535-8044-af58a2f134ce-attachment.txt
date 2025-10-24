@@ -1,0 +1,39 @@
+<!--?xml version='1.0' encoding='UTF-8' standalone='yes' ?-->
+<html>
+ <head></head>
+ <body>
+  <hierarchy index="0" class="hierarchy" rotation="0" width="1440" height="3120">
+   <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3120]" displayed="true">
+    <android.widget.linearlayout index="0" package="com.win.miwin_app" class="android.widget.LinearLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+     <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" resource-id="android:id/content" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+      <android.widget.framelayout index="0" package="com.win.miwin_app" class="android.widget.FrameLayout" text="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="true" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+       <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+        <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+         <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,3036]" displayed="true">
+          <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1440,341]" displayed="true">
+           <android.widget.button index="0" package="com.win.miwin_app" class="android.widget.Button" text="" content-desc="Back" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,145][196,341]" displayed="true" />
+           <android.view.view index="1" package="com.win.miwin_app" class="android.view.View" text="" content-desc="Métodos de pago" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[510,212][930,275]" displayed="true" />
+          </android.view.view>
+          <android.view.view index="1" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,341][1440,3036]" displayed="true">
+           <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,341][1440,3036]" displayed="true">
+            <android.view.view index="0" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,425][1384,873]" displayed="true">
+             <android.widget.imageview index="0" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="Pagos en línea" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,425][706,831]" displayed="true" />
+             <android.widget.imageview index="1" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="Bancos" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[734,425][1384,831]" displayed="true" />
+            </android.view.view>
+            <android.view.view index="1" package="com.win.miwin_app" class="android.view.View" text="" resource-id="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,873][1384,1321]" displayed="true">
+             <android.widget.imageview index="0" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="Agentes" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[56,873][706,1279]" displayed="true" />
+             <android.widget.imageview index="1" package="com.win.miwin_app" class="android.widget.ImageView" text="" content-desc="Bancos en línea" resource-id="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[734,873][1384,1279]" displayed="true" />
+            </android.view.view>
+           </android.view.view>
+          </android.view.view>
+         </android.view.view>
+        </android.view.view>
+       </android.view.view>
+      </android.widget.framelayout>
+     </android.widget.framelayout>
+    </android.widget.linearlayout>
+    <android.view.view index="1" package="com.win.miwin_app" class="android.view.View" text="" resource-id="android:id/navigationBarBackground" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,3036][1440,3120]" displayed="true" />
+   </android.widget.framelayout>
+  </hierarchy>
+ </body>
+</html>

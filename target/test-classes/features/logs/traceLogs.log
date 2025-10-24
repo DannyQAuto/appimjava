@@ -1,0 +1,18 @@
+19:53:39.930 INFO  AUTOMATION - Suite iniciada: Default Suite
+19:53:40.049 DEBUG AUTOMATION - Inicializando el driver
+19:53:40.057 DEBUG AUTOMATION - Inicializando el driver
+19:53:47.759 DEBUG AUTOMATION - Asignando el driver al driver provider
+19:53:47.764 INFO  AUTOMATION - Comenzando el test: fallidoTest
+19:53:47.766 INFO  AUTOMATION - Esperando 2 segundos
+19:53:49.776 INFO  AUTOMATION - Forzando que falle test
+19:53:49.795 INFO  AUTOMATION - Test fallido:fallidoTest
+19:53:49.855 DEBUG AUTOMATION - Tomando screenshott
+19:53:50.405 DEBUG AUTOMATION - Matando el driver
+19:53:50.834 DEBUG AUTOMATION - Inicializando el driver
+19:53:50.835 DEBUG AUTOMATION - Inicializando el driver
+19:53:56.333 DEBUG AUTOMATION - Asignando el driver al driver provider
+19:53:56.334 INFO  AUTOMATION - Comenzando el test: primerTest
+19:53:56.335 INFO  AUTOMATION - Esperando 3 segundos
+19:53:59.338 INFO  AUTOMATION - Test Existoso: primerTest
+19:53:59.341 DEBUG AUTOMATION - Matando el driver
+19:53:59.800 INFO  AUTOMATION - Suite finalizada: Default Suite

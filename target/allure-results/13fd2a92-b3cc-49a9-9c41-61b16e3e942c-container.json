@@ -1,0 +1,1 @@
+{"uuid":"13fd2a92-b3cc-49a9-9c41-61b16e3e942c","name":"Automation.ShoppingTests.setUp","children":["73eb9c1f-c8df-486f-adda-64f3501d5fd9"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1734366293939,"stop":1734366298372}],"afters":[],"start":1734366293939,"stop":1734366298372}

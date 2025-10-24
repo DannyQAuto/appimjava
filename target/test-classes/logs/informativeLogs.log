@@ -1,0 +1,10 @@
+11:48:05.848 INFO  AUTOMATION - Suite iniciada: Default Suite
+11:48:18.169 INFO  AUTOMATION - Esperando que la pagina Solicitudes cargue
+11:48:21.698 INFO  AUTOMATION - Solicitudes ha cargado satisfactoriamente
+11:48:21.703 INFO  AUTOMATION - LOGIN
+11:48:21.900 INFO  AUTOMATION - Escribiendo el dni
+11:48:23.549 INFO  AUTOMATION - Clic en ingresar dni
+11:48:25.634 INFO  AUTOMATION - Comenzando el test: ValidarSolicitudes
+11:48:25.671 INFO  AUTOMATION - Click al codigo
+11:48:26.431 INFO  AUTOMATION - Test fallido:ValidarSolicitudes
+11:48:27.111 INFO  AUTOMATION - Suite finalizada: Default Suite

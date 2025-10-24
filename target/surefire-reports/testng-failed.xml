@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Automation.ShoppingTests">
+        <methods>
+          <include name="dragDropItemTest"/>
+          <include name="masterTearDown"/>
+          <include name="masterSetUp"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- Automation.ShoppingTests -->
+      <class name="Automation.BurgerMenuTests">
+        <methods>
+          <include name="botonXTest"/>
+          <include name="logoutTest"/>
+          <include name="masterTearDown"/>
+          <include name="setUp"/>
+          <include name="masterSetUp"/>
+        </methods>
+      </class> <!-- Automation.BurgerMenuTests -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

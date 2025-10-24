@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="12" failed="1" skipped="2">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-12-16T11:16:38 PET" name="Surefire suite" finished-at="2024-12-16T11:20:03 PET" duration-ms="204707">
+    <groups>
+      <group name="regression">
+        <method signature="BurgerMenuTests.botonXTest()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" name="botonXTest" class="Automation.BurgerMenuTests"/>
+        <method signature="BurgerMenuTests.logoutTest()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" name="logoutTest" class="Automation.BurgerMenuTests"/>
+        <method signature="DeepLinkTest.ItemDetalleDeepLinkTest()[pri:0, instance:Automation.DeepLinkTest@59496961]" name="ItemDetalleDeepLinkTest" class="Automation.DeepLinkTest"/>
+        <method signature="DeepLinkTest.completarComprobarDeepLinkTest()[pri:0, instance:Automation.DeepLinkTest@59496961]" name="completarComprobarDeepLinkTest" class="Automation.DeepLinkTest"/>
+        <method signature="ItemDetailTest.clickBackProductsTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" name="clickBackProductsTest" class="Automation.ItemDetailTest"/>
+        <method signature="ItemDetailTest.presionarBotonAtrasTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" name="presionarBotonAtrasTest" class="Automation.ItemDetailTest"/>
+        <method signature="ItemDetailTest.verificarPaginaTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" name="verificarPaginaTest" class="Automation.ItemDetailTest"/>
+        <method signature="LoginTest.VerificarLabelCredecialesTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" name="VerificarLabelCredecialesTest" class="Automation.LoginTest"/>
+        <method signature="LoginTest.VerificarPaginaTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" name="VerificarPaginaTest" class="Automation.LoginTest"/>
+        <method signature="LoginTest.credencialesBloqueadasTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" name="credencialesBloqueadasTest" class="Automation.LoginTest"/>
+        <method signature="LoginTest.tabStandarUserTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" name="tabStandarUserTest" class="Automation.LoginTest"/>
+        <method signature="ShoppingTests.VerificarPaginaTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" name="VerificarPaginaTest" class="Automation.ShoppingTests"/>
+        <method signature="ShoppingTests.dragDropItemTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" name="dragDropItemTest" class="Automation.ShoppingTests"/>
+        <method signature="ShoppingTests.filtroPrecioTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" name="filtroPrecioTest" class="Automation.ShoppingTests"/>
+        <method signature="YourCartTests.deleteSwipeTest()[pri:0, instance:Automation.YourCartTests@bb9ab64]" name="deleteSwipeTest" class="Automation.YourCartTests"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="BurgerMenuTests.logoutTest()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" name="logoutTest" class="Automation.BurgerMenuTests"/>
+        <method signature="DeepLinkTest.ItemDetalleDeepLinkTest()[pri:0, instance:Automation.DeepLinkTest@59496961]" name="ItemDetalleDeepLinkTest" class="Automation.DeepLinkTest"/>
+        <method signature="ItemDetailTest.clickBackProductsTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" name="clickBackProductsTest" class="Automation.ItemDetailTest"/>
+        <method signature="ItemDetailTest.verificarPaginaTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" name="verificarPaginaTest" class="Automation.ItemDetailTest"/>
+        <method signature="LoginTest.VerificarPaginaTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" name="VerificarPaginaTest" class="Automation.LoginTest"/>
+        <method signature="LoginTest.credencialesBloqueadasTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" name="credencialesBloqueadasTest" class="Automation.LoginTest"/>
+        <method signature="ShoppingTests.VerificarPaginaTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" name="VerificarPaginaTest" class="Automation.ShoppingTests"/>
+        <method signature="ShoppingTests.filtroPrecioTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" name="filtroPrecioTest" class="Automation.ShoppingTests"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2024-12-16T11:16:38 PET" name="Surefire test" finished-at="2024-12-16T11:20:03 PET" duration-ms="204707">
+      <class name="Automation.ItemDetailTest">
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:25 PET" name="masterSetUp" finished-at="2024-12-16T11:17:32 PET" duration-ms="6810" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:32 PET" name="setUp" finished-at="2024-12-16T11:17:38 PET" duration-ms="6002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="clickBackProductsTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:38 PET" name="clickBackProductsTest" finished-at="2024-12-16T11:17:39 PET" duration-ms="862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickBackProductsTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:39 PET" name="masterTearDown" finished-at="2024-12-16T11:17:39 PET" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:39 PET" name="masterSetUp" finished-at="2024-12-16T11:17:46 PET" duration-ms="6626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:46 PET" name="setUp" finished-at="2024-12-16T11:17:52 PET" duration-ms="5848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="presionarBotonAtrasTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:52 PET" name="presionarBotonAtrasTest" finished-at="2024-12-16T11:17:53 PET" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- presionarBotonAtrasTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:53 PET" name="masterTearDown" finished-at="2024-12-16T11:17:53 PET" duration-ms="514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:17:53 PET" name="masterSetUp" finished-at="2024-12-16T11:18:00 PET" duration-ms="7155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:18:00 PET" name="setUp" finished-at="2024-12-16T11:18:07 PET" duration-ms="6391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verificarPaginaTest()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:18:07 PET" name="verificarPaginaTest" finished-at="2024-12-16T11:18:11 PET" duration-ms="3954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verificarPaginaTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.ItemDetailTest@787f32b7]" started-at="2024-12-16T11:18:11 PET" name="masterTearDown" finished-at="2024-12-16T11:18:11 PET" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+      </class> <!-- Automation.ItemDetailTest -->
+      <class name="Automation.ShoppingTests">
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:18:59 PET" name="masterSetUp" finished-at="2024-12-16T11:19:06 PET" duration-ms="6923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:06 PET" name="setUp" finished-at="2024-12-16T11:19:11 PET" duration-ms="4577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerificarPaginaTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:11 PET" name="VerificarPaginaTest" finished-at="2024-12-16T11:19:11 PET" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerificarPaginaTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:11 PET" name="masterTearDown" finished-at="2024-12-16T11:19:11 PET" duration-ms="374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:11 PET" name="masterSetUp" finished-at="2024-12-16T11:19:18 PET" duration-ms="6708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:18 PET" name="setUp" finished-at="2024-12-16T11:19:23 PET" duration-ms="4663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dragDropItemTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:23 PET" name="dragDropItemTest" finished-at="2024-12-16T11:19:32 PET" duration-ms="8963" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [09bf9e89-a15f-4aab-b1a2-34ea53e99c32, findElement {value=description("test-Cart").childSelector(className("android.widget.TextView")), using=-android uiautomator}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 09bf9e89-a15f-4aab-b1a2-34ea53e99c32]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [09bf9e89-a15f-4aab-b1a2-34ea53e99c32, findElement {value=description("test-Cart").childSelector(className("android.widget.TextView")), using=-android uiautomator}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 09bf9e89-a15f-4aab-b1a2-34ea53e99c32
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at Automation.ShoppingTests.dragDropItemTest(ShoppingTests.java:113)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dragDropItemTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:33 PET" name="masterTearDown" finished-at="2024-12-16T11:19:33 PET" duration-ms="531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:33 PET" name="masterSetUp" finished-at="2024-12-16T11:19:40 PET" duration-ms="6692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:40 PET" name="setUp" finished-at="2024-12-16T11:19:44 PET" duration-ms="4372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="filtroPrecioTest()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:44 PET" name="filtroPrecioTest" finished-at="2024-12-16T11:19:47 PET" duration-ms="2256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filtroPrecioTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.ShoppingTests@76c52298]" started-at="2024-12-16T11:19:47 PET" name="masterTearDown" finished-at="2024-12-16T11:19:47 PET" duration-ms="465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+      </class> <!-- Automation.ShoppingTests -->
+      <class name="Automation.DeepLinkTest">
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.DeepLinkTest@59496961]" started-at="2024-12-16T11:17:05 PET" name="masterSetUp" finished-at="2024-12-16T11:17:12 PET" duration-ms="6592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method signature="ItemDetalleDeepLinkTest()[pri:0, instance:Automation.DeepLinkTest@59496961]" started-at="2024-12-16T11:17:12 PET" name="ItemDetalleDeepLinkTest" finished-at="2024-12-16T11:17:14 PET" duration-ms="2235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ItemDetalleDeepLinkTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.DeepLinkTest@59496961]" started-at="2024-12-16T11:17:14 PET" name="masterTearDown" finished-at="2024-12-16T11:17:15 PET" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.DeepLinkTest@59496961]" started-at="2024-12-16T11:17:15 PET" name="masterSetUp" finished-at="2024-12-16T11:17:21 PET" duration-ms="6946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method signature="completarComprobarDeepLinkTest()[pri:0, instance:Automation.DeepLinkTest@59496961]" started-at="2024-12-16T11:17:21 PET" name="completarComprobarDeepLinkTest" finished-at="2024-12-16T11:17:24 PET" duration-ms="2980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completarComprobarDeepLinkTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.DeepLinkTest@59496961]" started-at="2024-12-16T11:17:24 PET" name="masterTearDown" finished-at="2024-12-16T11:17:25 PET" duration-ms="431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+      </class> <!-- Automation.DeepLinkTest -->
+      <class name="Automation.YourCartTests">
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.YourCartTests@bb9ab64]" started-at="2024-12-16T11:19:47 PET" name="masterSetUp" finished-at="2024-12-16T11:19:54 PET" duration-ms="7202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.YourCartTests@bb9ab64]" started-at="2024-12-16T11:19:54 PET" name="setUp" finished-at="2024-12-16T11:19:56 PET" duration-ms="2170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="deleteSwipeTest()[pri:0, instance:Automation.YourCartTests@bb9ab64]" started-at="2024-12-16T11:19:56 PET" name="deleteSwipeTest" finished-at="2024-12-16T11:20:02 PET" duration-ms="5981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteSwipeTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.YourCartTests@bb9ab64]" started-at="2024-12-16T11:20:02 PET" name="masterTearDown" finished-at="2024-12-16T11:20:03 PET" duration-ms="382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+      </class> <!-- Automation.YourCartTests -->
+      <class name="Automation.LoginTest">
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:11 PET" name="masterSetUp" finished-at="2024-12-16T11:18:18 PET" duration-ms="6959" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:18 PET" name="setUp" finished-at="2024-12-16T11:18:19 PET" duration-ms="1424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerificarLabelCredecialesTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:19 PET" name="VerificarLabelCredecialesTest" finished-at="2024-12-16T11:18:22 PET" duration-ms="3073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerificarLabelCredecialesTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:22 PET" name="masterTearDown" finished-at="2024-12-16T11:18:23 PET" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:23 PET" name="masterSetUp" finished-at="2024-12-16T11:18:30 PET" duration-ms="6920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:30 PET" name="setUp" finished-at="2024-12-16T11:18:31 PET" duration-ms="1280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerificarPaginaTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:31 PET" name="VerificarPaginaTest" finished-at="2024-12-16T11:18:31 PET" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerificarPaginaTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:31 PET" name="masterTearDown" finished-at="2024-12-16T11:18:32 PET" duration-ms="431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:32 PET" name="masterSetUp" finished-at="2024-12-16T11:18:39 PET" duration-ms="7014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:39 PET" name="setUp" finished-at="2024-12-16T11:18:40 PET" duration-ms="1481" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="credencialesBloqueadasTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:40 PET" name="credencialesBloqueadasTest" finished-at="2024-12-16T11:18:43 PET" duration-ms="3123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- credencialesBloqueadasTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:43 PET" name="masterTearDown" finished-at="2024-12-16T11:18:44 PET" duration-ms="714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:44 PET" name="masterSetUp" finished-at="2024-12-16T11:18:51 PET" duration-ms="7558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:51 PET" name="setUp" finished-at="2024-12-16T11:18:53 PET" duration-ms="1362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tabStandarUserTest()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:53 PET" name="tabStandarUserTest" finished-at="2024-12-16T11:18:59 PET" duration-ms="5935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tabStandarUserTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.LoginTest@6aef4eb8]" started-at="2024-12-16T11:18:59 PET" name="masterTearDown" finished-at="2024-12-16T11:18:59 PET" duration-ms="380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+      </class> <!-- Automation.LoginTest -->
+      <class name="Automation.BurgerMenuTests">
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:16:38 PET" name="masterSetUp" finished-at="2024-12-16T11:16:48 PET" duration-ms="10005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:16:48 PET" name="setUp" finished-at="2024-12-16T11:16:52 PET" duration-ms="4019" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [606227a3-baa8-43cc-9ae5-29e6ad424563, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 606227a3-baa8-43cc-9ae5-29e6ad424563]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [606227a3-baa8-43cc-9ae5-29e6ad424563, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 606227a3-baa8-43cc-9ae5-29e6ad424563
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at Automation.BurgerMenuTests.setUp(BurgerMenuTests.java:37)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="botonXTest()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:16:54 PET" name="botonXTest" finished-at="2024-12-16T11:16:54 PET" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [606227a3-baa8-43cc-9ae5-29e6ad424563, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 606227a3-baa8-43cc-9ae5-29e6ad424563]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [606227a3-baa8-43cc-9ae5-29e6ad424563, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 606227a3-baa8-43cc-9ae5-29e6ad424563
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at Automation.BurgerMenuTests.setUp(BurgerMenuTests.java:37)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- botonXTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:16:54 PET" name="masterTearDown" finished-at="2024-12-16T11:16:54 PET" duration-ms="615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+        <test-method is-config="true" signature="masterSetUp()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:16:54 PET" name="masterSetUp" finished-at="2024-12-16T11:17:00 PET" duration-ms="5402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:17:00 PET" name="setUp" finished-at="2024-12-16T11:17:03 PET" duration-ms="3632" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [092c385f-f13c-4092-837b-330e3a579b9d, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 092c385f-f13c-4092-837b-330e3a579b9d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [092c385f-f13c-4092-837b-330e3a579b9d, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 092c385f-f13c-4092-837b-330e3a579b9d
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at Automation.BurgerMenuTests.setUp(BurgerMenuTests.java:37)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logoutTest()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:17:05 PET" name="logoutTest" finished-at="2024-12-16T11:17:05 PET" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [092c385f-f13c-4092-837b-330e3a579b9d, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 092c385f-f13c-4092-837b-330e3a579b9d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [092c385f-f13c-4092-837b-330e3a579b9d, findElement {value=test-Menu, using=accessibility id}]
+Capabilities {appium:app: C:\Users\Daniel Espiritu\Id..., appium:appPackage: com.swaglabsmobileapp, appium:appWaitActivity: com.swaglabsmobileapp.MainA..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: C:\Users\Daniel Espiritu\Id..., appWaitActivity: com.swaglabsmobileapp.MainA..., autoGrantPermissions: true, automationName: UiAutomator2, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 15, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 3036, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 092c385f-f13c-4092-837b-330e3a579b9d
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at Automation.BurgerMenuTests.setUp(BurgerMenuTests.java:37)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method is-config="true" signature="masterTearDown()[pri:0, instance:Automation.BurgerMenuTests@2a9bc08f]" started-at="2024-12-16T11:17:05 PET" name="masterTearDown" finished-at="2024-12-16T11:17:05 PET" duration-ms="573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- masterTearDown -->
+      </class> <!-- Automation.BurgerMenuTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

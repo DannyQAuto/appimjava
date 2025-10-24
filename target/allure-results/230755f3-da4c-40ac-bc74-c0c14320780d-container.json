@@ -1,0 +1,1 @@
+{"uuid":"230755f3-da4c-40ac-bc74-c0c14320780d","name":"AppWin.solicitudeswin.setUp","children":["f8126400-79c4-470f-823b-e08b694f638a"],"description":"","befores":[{"name":"setUp","status":"broken","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1750181328459,"stop":1750181328460}],"afters":[],"start":1750181328459,"stop":1750181328460}

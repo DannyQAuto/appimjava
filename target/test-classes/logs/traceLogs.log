@@ -1,0 +1,18 @@
+11:48:05.848 INFO  AUTOMATION - Suite iniciada: Default Suite
+11:48:06.079 DEBUG AUTOMATION - Inicializando el driver
+11:48:06.083 DEBUG AUTOMATION - Inicializando el driver
+11:48:17.801 DEBUG AUTOMATION - Asignando el driver al driver provider
+11:48:18.169 INFO  AUTOMATION - Esperando que la pagina Solicitudes cargue
+11:48:21.698 INFO  AUTOMATION - Solicitudes ha cargado satisfactoriamente
+11:48:21.703 INFO  AUTOMATION - LOGIN
+11:48:21.900 INFO  AUTOMATION - Escribiendo el dni
+11:48:23.549 INFO  AUTOMATION - Clic en ingresar dni
+11:48:25.634 INFO  AUTOMATION - Comenzando el test: ValidarSolicitudes
+11:48:25.671 INFO  AUTOMATION - Click al codigo
+11:48:25.723 DEBUG AUTOMATION - Tomando screenshot allure
+11:48:26.431 INFO  AUTOMATION - Test fallido:ValidarSolicitudes
+11:48:26.431 DEBUG AUTOMATION - Tomando screenshott
+11:48:27.069 DEBUG AUTOMATION - Tomando page source
+11:48:27.069 DEBUG AUTOMATION - Creando los directorios padres si no existen
+11:48:27.082 DEBUG AUTOMATION - Matando el driver
+11:48:27.111 INFO  AUTOMATION - Suite finalizada: Default Suite

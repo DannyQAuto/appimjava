@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c00c4043-693c-467c-91f6-1961662fb502" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2p52Ip0s5D99dUORmEBnulAC82f" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;TestNG.BurgerMenuTests.botonXTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.BurgerMenuTests.logoutTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DeepLinkTest.ItemDetalleDeepLinkTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DeepLinkTest.completarComprobarDeepLinkTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DrawingTest.dibujo1Test.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DrawingTest.dibujo2Test.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DrawingTest.dibujo3Test.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DrawingTest.dibujo4Test.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DrawingTest.dibujo5Test.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.DrawingTest.dibujo6Test.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ItemDetailTest.clickBackProductsTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ItemDetailTest.presionarBotonAtrasTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ItemDetailTest.verificarPaginaTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.TextoFalso.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.ValidarApp.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.VerificarLabelCredecialesTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.VerificarPaginaTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.blockedCredentialsTest (1).executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.blockedCredentialsTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.credencialesBloqueadasTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.tabStandarUserTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.verifyUITest (1).executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.LoginTest.verifyUITest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.PrimerTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.PrimerTest.fallidoTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.PrimerTest.primerTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.Reporteria.verificarRecibo.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ReporteriaProy.verificarRecibo.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ReporteriaProy.verifyReport.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ShoopingTests.verifyUITest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ShoppingTests.VerificarPaginaTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ShoppingTests.credencialesBloqueadasTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ShoppingTests.dragDropItemTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ShoppingTests.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ShoppingTests.filtroPrecioTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.YourCartTests.deleteSwipeTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.solicitudeswin.ValidarSolicitudes.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.solicitudeswin.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.solicitudeswin.verifyUITest.executor&quot;: &quot;Run&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Daniel Espiritu/IdeaProjects/APPIUM_WIN&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM1" />
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM1\src\main\resources" />
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM\src\main\resources" />
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM\src\main\java\utilities" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\APPIUM_WIN\src\test\resources\apk" />
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM1\src\test\resources" />
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM1\src\test\resources\features" />
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM1\src\test\resources\logs" />
+      <recent name="C:\Users\Daniel Espiritu\IdeaProjects\QAAPIUM1\src\main\resources\apk" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG.solicitudeswin.ValidarSolicitudes">
+    <configuration name="LoginTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="APPIUM_WIN" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="AppWin.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="AppWin" />
+      <option name="MAIN_CLASS_NAME" value="AppWin.LoginTest" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoginTest.ValidarApp" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="APPIUM_WIN" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="AppWin.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="AppWin" />
+      <option name="MAIN_CLASS_NAME" value="AppWin.LoginTest" />
+      <option name="METHOD_NAME" value="ValidarApp" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="solicitudeswin" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="APPIUM_WIN" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="AppWin.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="AppWin" />
+      <option name="MAIN_CLASS_NAME" value="AppWin.solicitudeswin" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="solicitudeswin.ValidarSolicitudes" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="APPIUM_WIN" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="AppWin.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="AppWin" />
+      <option name="MAIN_CLASS_NAME" value="AppWin.solicitudeswin" />
+      <option name="METHOD_NAME" value="ValidarSolicitudes" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="solicitudeswin.verifyUITest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="APPIUM_WIN" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="AppWin.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="AppWin" />
+      <option name="MAIN_CLASS_NAME" value="AppWin.solicitudeswin" />
+      <option name="METHOD_NAME" value="verifyUITest" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.solicitudeswin.ValidarSolicitudes" />
+        <item itemvalue="TestNG.solicitudeswin.verifyUITest" />
+        <item itemvalue="TestNG.solicitudeswin" />
+        <item itemvalue="TestNG.LoginTest" />
+        <item itemvalue="TestNG.LoginTest.ValidarApp" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c00c4043-693c-467c-91f6-1961662fb502" name="Changes" comment="" />
+      <created>1732041539924</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1732041539924</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/utilities/FileManager.java</url>
+          <line>17</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/utilities/Gestures.java</url>
+          <line>94</line>
+          <option name="timeStamp" value="20" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/utilities/Gestures.java</url>
+          <line>197</line>
+          <option name="timeStamp" value="21" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/Automation/DeepLinkTest.java</url>
+          <line>12</line>
+          <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/AppWin/LoginTest.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="40" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/test/java/Automation/ItemDetailTest.java</url>
+          <line>78</line>
+          <properties class="Automation.ItemDetailTest" method="clickBackProductsTest">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/test/java/AppWin/Reporteria.java</url>
+          <line>18</line>
+          <properties class="AppWin.Reporteria" method="verificarRecibo">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="35" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/test/java/AppWin/LoginTest.java</url>
+          <line>26</line>
+          <properties class="AppWin.LoginTest" method="verifyUITest">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="45" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
